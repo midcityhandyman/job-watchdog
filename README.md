@@ -147,6 +147,8 @@ The demo pushes invented job history through the real wrapper on a fake clock, t
 
 This is a clean rewrite of a pattern the author uses to keep an eye on the scheduled jobs of two small service companies. This repository is the demonstration version: what it proves is what its tests and demo show. All data, job names and history here are synthetic.
 
+[A failure no job alert would have caught: AI call summaries that went blank with no error.](https://executionleader.com/ai-summary-format-check/?utm_source=github)
+
 ## Limitations
 
 - **No real alert delivery.** The only channels are console (prints a line) and mock (appends JSON lines to a file). There is no email, chat, SMS or pager integration and none has been written or tested. A channel is any object with `send(alert)`, so adding one is small, but it is not here.
