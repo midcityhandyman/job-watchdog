@@ -47,6 +47,8 @@ def _positive(job: str, key: str, value) -> float:
 
 
 def _parse_exit(job: str, raw: dict) -> AllowedExit:
+    if not isinstance(raw, dict):
+        raise ConfigError(f"job {job!r}: each allowed exit must be an object")
     code = raw.get("code")
     if isinstance(code, bool) or not isinstance(code, int):
         raise ConfigError(f"job {job!r}: allowed exit needs an integer code")
